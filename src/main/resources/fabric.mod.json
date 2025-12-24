@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "wynnartisan",
+  "version": "${version}",
+  "name": "WynnArtisan",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/wynnartisan/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "millo.wynnartisan.client.WynnartisanDataGenerator"
+    ],
+    "client": [
+      "millo.wynnartisan.client.WynnartisanClient"
+    ],
+    "main": [
+      "millo.wynnartisan.WynnArtisan"
+    ]
+  },
+  "mixins": [
+    "wynnartisan.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
